@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="/css/fonts.css">
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/index.css">
+  <link rel="icon" href="/images/logo.svg" type="image/svg+xml">
+  <title>Pump Rivals | Dashboard</title>
+</head>
+
+<body class="d-md-flex">
+
+  <!-- #region Nav -->
+
+  <header id="nav-container">
+
+  </header>
+
+  <!-- #endregion -->
+
+  <main class="container">
+    <!-- Quote of the Day -->
+    <section>
+      <h2 class="topic-title">Quote of the Day</h2>
+      <div class="quote text-center position-relative d-flex justify-content-center align-items-center">
+        <i class="fa-solid fa-quote-left"></i>
+        <i class="fa-solid fa-quote-right"></i>
+        <h3 id="quotePlace">Sweat is fat crying.</h3>
+      </div>
+    </section>
+    <div class="row">
+      <!-- Calendar Widget -->
+      <section class="col-lg-7">
+        <h2 class="topic-title">Training History</h2>
+        <div class="card calendar-card">
+          <div class="calendar">
+            <div class="header d-flex justify-content-between align-items-center mb-3 px-2">
+              <button class="button" id="prev"><i class="fa-regular fa-circle-left"></i></button>
+              <h2 id="month-year"></h2>
+              <button class="button" id="next"><i class="fa-regular fa-circle-right"></i></button>
+            </div>
+            <!-- Table Layout for Calendar -->
+            <div class="table-div">
+              <table class="calendar-table">
+                <thead>
+                  <tr class="weekdays">
+                    <th>M</th>
+                    <th>Tu</th>
+                    <th>W</th>
+                    <th>Th</th>
+                    <th>F</th>
+                    <th>Sa</th>
+                    <th>Su</th>
+                  </tr>
+                </thead>
+                <tbody id="days">
+                  <!-- Calendar days will be dynamically injected as table rows with 7 cells each -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+      </section>
+      <section class="col-lg-5 card-section">
+        <!-- Streak Box -->
+        <h2 class="topic-title">Activity</h2>
+        <div class="card box streak-box text-center p-4 mb-3">
+          <h3 class="fw-bold text-warning"><span id="streakAmount">0</span> DAY(S)</h3>
+          <p>Streak</p>
+        </div>
+        <!-- Rank Box -->
+        <div class="card box rank-box p-3 text-center mb-3">
+          <h3 id="rankPlace" class="fw-bold text-warning">Unranked</h3>
+          <p>Current Rank</p>
+        </div>
+        <!-- Friends Box -->
+        <div class="card p-3 friends text-center">
+          <h3 class="fw-bold text-warning">Friends</h3>
+          <p id="showNoFriends">You have no friends. Find some!</p>
+          <ul id="friendList" class="d-none">
+
+          </ul>
+          <button id="addFriendsBtn" class="btn btn-danger" data-bs-toggle="modal"
+            data-bs-target="#addFriendsModal">Find Friends</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ADD FRIENDS MODAL -->
+  <div class="modal fade" id="addFriendsModal" tabindex="-1" aria-labelledby="addFriendsModalLabel"
+  aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content card">
+      <div class="modal-header">
+        <div>
+          <h4 class="modal-title" id="addFriendsModalLabel">Find Friends</h4>
+          <input type="text" id="searchInput" class="search-bar friend-search" placeholder="Search players...">
+        </div>
+        <button type="button" class="modal-close" data-bs-dismiss="modal" aria-label="Close">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modal-body d-flex flex-column" id="modalContent">
+
+      </div>
+    </div>
+  </div>
+</div>
+    <!-- DELETE FRIEND MODAL -->
+    <div class="modal fade" id="deleteFriendModal" tabindex="-1" aria-labelledby="deleteFriendModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content card">
+          <div class="modal-header">
+            <h4 class="modal-title" id="deleteFriendModalLabel">Delete Friend</h4>
+            <button type="button" class="modal-close" data-bs-dismiss="modal" aria-label="Close">
+              <i class="fa-solid fa-xmark"></i>
+          </div>
+          <div class="modal-body">
+            <h5>Are you sure you want to delete this friend?</h5>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-danger" id="confirmDeleteBtn">Yes</button>
+            <button type="button" class="btn btn-outline-danger" id="cancelDeleteBtn" data-bs-dismiss="modal">No</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+  <script src="/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="/javascript/alerts.js"></script>
+  <script src="/javascript/main.js"></script>
+  <script src="/javascript/loadTemplate.js"></script>
+  <script src="/javascript/index.js"></script>
+</body>
+</html>

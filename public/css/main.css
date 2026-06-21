@@ -1,0 +1,457 @@
+:root {
+    /* Dynamic colors */
+    --color-font: light-dark(black, white);
+    --color-primary: light-dark(#ffff, #181818);
+    --color-secondary: light-dark(#EAF2F4, #232323);
+    --color-border: light-dark(#807e7e, #3f3f3f);
+
+    /* Color palette */
+    --color-brand: #D90429;
+    --color-brand-alt: #a0001b;
+    --color-1: grey;
+    --color-2: #e4929c;
+    
+
+    --color-gradient: linear-gradient(to left, var(--color-2), var(--color-brand));
+
+    /* Font */
+
+    --font-size-quote: 6rem;
+    --font-size-bubble-icon: 3rem;
+ 
+    --font-size-icon: 1.5rem;
+    --font-size-large: 1.2rem;
+    --font-size-medium: 1.1rem;
+    --font-size-small: 1rem;
+    --font-size-xsmall: .9rem;
+
+    --font-family-main: "Oswald";
+    --font-family-brand: "Windpower";
+
+
+    /* Padding */
+    --padding-xsmall: 10px;
+    --padding-small: 20px;
+    --padding-medium: 30px;
+
+    /* Nav */
+    --width-sideNav: 280px;
+    --height-bottom-nav:80px;
+
+    /* Misc */
+    --width-card: 500px;
+    --border-radius: 25px;
+    --scale-small: 1.1;
+    --border-small: 2px;
+    --border-medium: 3px;
+    --border-large: 4px;
+}
+
+html 
+{
+    color-scheme: light dark;
+}
+
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-family-main);
+    color: var(--color-font);
+}
+
+body
+{
+    position: relative;
+    color: var(--color-font);
+    background: var(--color-primary);
+
+    background-image: radial-gradient(var(--color-secondary) 2px, transparent 0);
+    background-size: 40px 40px;
+}
+
+h1, h2, h3, h4, h5, h6
+{
+    color: var(--color-font);
+}
+
+
+
+main 
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+}
+
+
+#nav-container
+{
+    display: contents;
+}
+
+.form-container
+{
+    width: 100%;
+   
+}
+
+section
+{
+    padding-top: var(--padding-medium);
+}
+
+
+.card
+{
+    color: var(--color-font);
+    background-color: var(--color-secondary);
+    border-radius: var(--border-radius);
+    border: var(--border-small) solid var(--color-border);
+    
+    padding: var(--padding-xsmall);
+}
+
+
+h1 
+{
+
+    font-family: var(--font-family-brand);
+    color: var(--color-brand);
+}
+
+/* Change the white to any color */
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus, 
+input:-webkit-autofill:active
+{
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: black;
+    transition: background-color 5000s ease-in-out 0s;
+    /* transition here does nothing in recent Chrome browsers, it's only a fallback solution for older versions of Chrome */    
+    box-shadow: inset 0 0 20px 20px var(--color-1);
+}
+
+
+/* #region Nav formázás */
+nav
+{
+    z-index: 999;
+    background: var(--color-secondary);
+    font-size: var(--font-size-medium);
+}
+
+.nav-link
+{
+    font-size: var(--font-size-medium);
+}
+
+nav a
+{
+    color: var(--color-font) !important;
+}
+
+nav a.active
+{
+    background: var(--color-gradient);
+    color: white !important;
+}
+
+.side-nav 
+{
+    height: 100vh;
+    width: var(--width-sideNav);
+    border-right: var(--border-small) solid var(--color-border);
+    position: relative;
+}
+
+.brand
+{
+    color: var(--font-color);
+    font-family: var(--font-family-brand);
+}
+
+.brand-alt
+{
+    margin: 0;
+    color: var(--color-1);
+}
+
+hr
+{
+    color: var(--color-1);
+}
+
+.notification-bell
+{
+    color: var(--color-font);
+    
+}
+
+.notifContainer
+{
+    flex-direction: column;
+    gap: var(--padding-xsmall);
+    background-color: var(--color-primary);
+    padding: var(--padding-xsmall);   
+    width: 400px;
+    max-width: 100vw;
+    max-height: 50vh;
+    overflow-y: scroll;
+    scrollbar-width: thin;
+    
+}
+
+.notifContainer.show
+{
+    display: flex;
+}
+
+.notifContainer > li
+{
+    
+    background-color: var(--color-secondary);
+    border-radius: var(--border-radius);
+    display: flex;
+    flex-direction: row;
+    padding: var(--padding-xsmall); 
+    gap: var(--padding-xsmall);
+   justify-content: center;
+   align-items: center;
+   max-width: 100%; 
+   justify-content: space-between;
+   align-items: center;
+
+}
+
+.notifContainer > li > a
+{
+    color: var(--color-font);
+
+
+    word-wrap: break-word; 
+    word-break: break-word; 
+    white-space: normal;
+    overflow-wrap: break-word;
+    
+    width: 100%; 
+}
+
+.notifContainer > li> .deleteBtn
+{
+    border-radius: 100%;
+    display: flex;
+    aspect-ratio: 1;
+    justify-content: center;
+    align-items: center;
+}
+
+.notifContainer> li > a:hover
+{
+    background-color: var(--color-secondary);
+    color: var(--color-font);
+}
+
+/* Mostly for Sign out dropdown */
+
+.dropdown > a
+{
+    color: var(--color-font);
+}
+
+.dropdown-menu
+{
+    background-color: var(--color-primary);
+}
+
+.dropdown-divider
+{
+    border-color: var(--color-3);
+}
+
+.dropdown-menu > li > a
+{
+    color: var(--color-font);
+}
+
+.dropdown-menu > li > a:hover
+{
+    background-color: var(--color-secondary);
+    color: var(--color-font);
+}
+
+.profile-pic
+{
+    width: 50px;
+    aspect-ratio: 1;
+    border: var(--border-small) solid var(--color-font);
+    object-fit: cover;
+}
+
+.top-nav 
+{
+
+    border-bottom: var(--border-small) solid var(--color-border);
+}
+
+
+.bottom-nav 
+{
+    border-top: var(--border-small) solid var(--color-border);
+    padding-block: var(--padding-small);
+}
+
+.bottom-nav .nav-link > i
+{
+    font-size: var(--font-size-icon);
+}
+
+.bottom-nav a img.profile-pic
+{
+    background: var(--color-font);
+    border: none;
+    padding: 2px;
+}
+
+.bottom-nav a.active img.profile-pic
+{
+    background: var(--color-gradient);
+}
+
+.bottom-nav a.active 
+{
+  background: var(--color-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+.notification-icon
+{
+    color: var(--color-font);
+}
+
+.dropdown .badge 
+{
+    font-size: 0.7rem;
+    top: 0;
+    right: 0;
+}
+
+/* #endregion */
+
+#alert-container 
+{
+    display: flex;
+    flex-direction: column;
+    gap: var(--padding-xsmall);
+    z-index: 9999;
+    overflow: hidden;
+    padding: var(--padding-small);
+}
+
+.custom-alert 
+{
+    
+    display: flex;
+    flex-direction: row;
+    gap: var(--padding-small);
+    justify-content: space-between;
+    align-items: center;
+
+    min-width: 220px;
+    padding: 15px 20px;
+    border-radius: 8px;
+    border: var(--border-small) solid var(--color-border);
+    background-color: var(--color-alert);
+    font-weight: bold;
+    opacity: 0;
+    transform: translateY(-30px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.custom-alert span
+{
+    color: white;
+}
+
+.custom-alert i
+{
+    font-size: var(--font-size-icon);
+    color: white;
+}
+
+.custom-alert.show 
+{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.alert-success 
+{
+    --color-alert: #4caf50;
+    --color-border: #73e677;
+}
+
+.alert-error 
+{
+    --color-alert: #f44336;
+    --color-border: #f7a59f;
+}
+
+.alert-info 
+{
+    --color-alert: #3383ec;
+    --color-border: #86b3ec;
+}
+
+.modal-content
+{
+    color: var(--color-font);
+    background-color: var(--color-secondary);
+    
+}
+
+.modal-header
+{
+    border-color: var(--color-1);
+    gap: var(--padding-small);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.modal-close
+{
+    position: absolute;
+    top: var(--padding-small);
+    right: var(--padding-small);
+
+    color: var(--color-font);
+    background-color: transparent;
+    border: none;
+    
+    font-size: var(--font-size-icon);
+    
+    aspect-ratio: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.search-bar 
+{
+    width: 100%;
+    border-radius: var(--border-radius);
+    border: 2px solid var(--color-brand);
+    padding-inline: var(--padding-small);
+    padding-block: var(--padding-xsmall);
+    background-color: var(--color-primary);
+    color: var(--color1);
+}

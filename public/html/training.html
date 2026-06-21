@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="/css/fonts.css">
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/training.css">
+  <link rel="icon" href="/images/logo.svg" type="image/svg+xml">
+  <title>Pump Rivals | Training</title>
+</head>
+
+<body class="d-md-flex">
+
+  <!-- #region Nav -->
+
+  <header id="nav-container">
+
+  </header>
+
+  <!-- #endregion -->
+
+  <main class="container">
+    <div class="carousel-container d-flex flex-column justify-content-center align-items-center w-100">
+        <h2 class="topic-title">Choose a Workout Type</h2>
+        <!-- #region Workout Type Carousel -->
+        <div id="carouselWorkoutTypeCaptions" class="carousel card slide w-100">
+            <div id="typeIndicators" class="carousel-indicators">
+
+            </div>
+            <div id="workoutTypes" class="carousel-inner h-100">
+
+            </div>
+            <button class="carousel-control carousel-control-prev" type="button" data-bs-target="#carouselWorkoutTypeCaptions"
+                data-bs-slide="prev">
+                <span class="fa fa-chevron-left" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control carousel-control-next" type="button" data-bs-target="#carouselWorkoutTypeCaptions"
+                data-bs-slide="next">
+                <span class="fa fa-chevron-right" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <!-- #endregion -->
+        <!-- #region Workout Regime Carousel -->
+        <h2 class="topic-title">Choose a Workout Regime</h2>
+        <div id="carouselWorkoutRegimeCaptions" class="carousel card slide w-100">
+            <div id="plansIndicators" class="carousel-indicators">
+              
+            </div>
+            <div id="workoutPlansContainer" class="carousel-inner h-100">
+
+            </div>
+            <button class="carousel-control carousel-control-prev" type="button" data-bs-target="#carouselWorkoutRegimeCaptions"
+                data-bs-slide="prev">
+                <span class="fa fa-chevron-left" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control carousel-control-next" type="button" data-bs-target="#carouselWorkoutRegimeCaptions"
+                data-bs-slide="next">
+                <span class="fa fa-chevron-right" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <!-- #endregion -->
+        <button id="startBtn" class="btn btn-danger d-inline align-self-center">Start</button>
+    </div>
+
+    <div id="showWorkoutDiv" class="container d-none">
+
+    </div>
+
+    <div id="customContent" class="container d-none">
+
+    </div>
+
+    <div id="addWorkoutDiv" class="card d-none">
+            <label for="workoutName">Give a name for your workout:</label>
+            <input type="text" id="workoutName">
+            <label for="workoutDescription">Give a description for your workout:</label>
+            <input type="text" id="workoutDescription" placeholder="(optional)">
+        <button id="nameWorkoutBtn" class="btn btn-danger">Confirm</button>
+    </div>
+
+
+</main>
+
+    <!-- Reload page MODAL -->
+    <div class="modal fade" id="refreshModal" tabindex="-1" aria-labelledby="refreshModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+        <div class="modal-content card">
+            <div class="modal-header">
+            <h4 class="modal-title" id="refreshModalLabel">Refresh site</h4>
+            <button type="button" class="modal-close" data-bs-dismiss="modal" aria-label="Close">
+                <i class="fa-solid fa-xmark"></i>
+            </div>
+            <div class="modal-body">
+            <h5>Are you sure you want exit this page? Any unsaved changes will be lost!</h5>
+            </div>
+            <div class="modal-footer">
+            <button type="button" class="btn btn-danger" id="confirmLeaveBtn">Yes</button>
+            <button type="button" class="btn btn-outline-danger" id="cancelLeaveBtn" data-bs-dismiss="modal">No</button>
+            </div>
+        </div>
+        </div>
+    </div>
+
+  <script src="/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="/javascript/alerts.js"></script>
+  <script src="/javascript/main.js"></script>
+  <script src="/javascript/loadTemplate.js"></script>
+  <script src="/javascript/training.js"></script>
+</body>
+</html>

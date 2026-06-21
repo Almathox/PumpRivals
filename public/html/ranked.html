@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="/css/fonts.css">
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/ranked.css">
+    <link rel="icon" href="/images/logo.svg" type="image/svg+xml">
+    <title>Pump Rivals | Ranked</title>
+</head>
+
+<body class="d-md-flex">
+
+    <!-- #region Nav -->
+
+    <header id="nav-container">
+
+    </header>
+
+    <!-- #endregion -->
+
+    <main class="container">
+        <div class="topic-header d-flex flex-column flex-md-row justify-content-between my-2">
+            <h2 class="topic-title col-12 text-center text-md-start col-md-6 m-0">Leaderboard</h2>
+            <div class="col-12 col-md-6 m-0 d-flex justify-content-end gap-2">
+                <input type="text" id="searchInput" class="search-bar" placeholder="Search players...">
+                <button id="filterFriendsBtn" class="btn btn-danger btn-filter" data-bs-toggle="tooltip" data-bs-placement="top"
+                title="Filter for Friends Only">
+                    <img src="/images/filter.png" alt="Friends">
+                </button>
+            </div>
+        </div>
+        <div class="card">
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Rank</th>
+                        <th scope="col">Name</th>
+                        <th scope="col">Score</th>
+                    </tr>
+                </thead>
+                <tbody id="leaderboard">
+
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="/javascript/alerts.js"></script>
+    <script src="/javascript/main.js"></script>
+    <script src="/javascript/loadTemplate.js"></script>
+    <script src="/javascript/ranked.js"></script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="/css/fonts.css">
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/auth.css">
+    <link rel="icon" href="/images/logo.svg" type="image/svg+xml">
+    <title>Pump Rivals | Authentication</title>
+</head>
+
+<body class="container">
+    <!-- Auth Section -->
+    <main class="container d-flex align-items-center justify-content-center h-100">
+        <!-- Login Form -->
+        <div class="form-container" id="login">
+            <form class="card p-4 shadow-sm">
+                <div class="text-center mb-4">
+                    <h1>Pump Rivals</h1>
+                </div>
+                <h2 class="h4 mb-3 text-center">LOGIN</h2>
+                <div class="mb-3">
+                    <label for="usernameLog" class="form-label">Username</label>
+                    <input tabindex="1" id="usernameLog" type="text" class="form-control" placeholder="Username"
+                        aria-label="Username">
+                </div>
+                <div class="mb-3">
+                    <label for="passwordLog" class="form-label">Password</label>
+                    <div class="input-group">
+                        <input tabindex="2" id="passwordLog" type="password" class="form-control" placeholder="Password"
+                            aria-label="Password">
+                        <button type="button" class="btn btn-outline-secondary eye-icon">
+                            <i class="fa-solid fa-eye-slash"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="mb-3 d-flex justify-content-between align-items-center">
+                    <a tabindex="3" href="#" class="forgotPwA">Forgot your password?</a>
+                </div>
+                <div class="d-grid">
+                    <input tabindex="4" id="loginBtn" type="button" class="btn btn-danger" value="Login">
+                </div>
+                <p class="text-center mt-3">Don't have an account?
+                    <a tabindex="5" class="registerA" href="#">Register</a>
+                </p>
+            </form>
+        </div>
+
+        <!-- Forgotten Password Form -->
+        <div class="form-container d-none card" id="forgotPw">
+            <form class="bubble p-4 shadow-sm">
+                <div class="text-center mb-4">
+                    <h1>Pump Rivals</h1>
+                </div>
+                <h2 class="h4 mb-3 text-center">FORGOTTEN PASSWORD</h2>
+                <div class="mb-3">
+                    <label for="emailForg" class="form-label">Email Address</label>
+                    <input tabindex="1" id="emailForg" type="email" class="form-control" placeholder="Email Address"
+                        aria-label="Email Address">
+                </div>
+                <div class="d-grid">
+                    <input tabindex="2" id="forgBtn" type="button" class="btn btn-danger" value="Send">
+                </div>
+                <p class="text-center mt-3">Don't have an account?
+                    <a tabindex="3" class="registerA" href="#">Register</a>
+                </p>
+                <p class="text-center">Remembered your password?
+                    <a tabindex="4" class="loginA" href="#" id="backToLoginLink">Back to Login</a>
+                </p>
+            </form>
+        </div>
+
+        <!-- Register Form -->
+        <div class="form-container d-none" id="register">
+            <form class="card p-4 shadow-sm">
+                <div class="text-center mb-4">
+                    <h1>Pump Rivals</h1>
+                </div>
+                <h2 class="h4 mb-3 text-center">REGISTER</h2>
+                <div class="mb-3">
+                    <label for="usernameReg" class="form-label">Username</label>
+                    <input tabindex="1" id="usernameReg" type="text" class="form-control" placeholder="Username"
+                        aria-label="Username">
+                </div>
+                <div class="mb-3">
+                    <label for="emailReg" class="form-label">Email Address</label>
+                    <input tabindex="2" id="emailReg" type="email" class="form-control" placeholder="Email Address"
+                        aria-label="Email Address">
+                </div>
+                <div class="mb-3">
+                    <label for="passwordReg" class="form-label">Password</label>
+                    <div class="input-group">
+                        <input tabindex="3" id="passwordReg" type="password" class="form-control" placeholder="Password"
+                            aria-label="Password">
+                        <button type="button" class="btn btn-outline-secondary eye-icon">
+                            <i class="fa-solid fa-eye-slash"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="passwordAgainReg" class="form-label">Password Again</label>
+                    <div class="input-group">
+                        <input tabindex="4" id="passwordAgainReg" type="password" class="form-control"
+                            placeholder="Password" aria-label="Password">
+                        <button type="button" class="btn btn-outline-secondary eye-icon">
+                            <i class="fa-solid fa-eye-slash"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="d-grid">
+                    <input tabindex="5" type="button" id="registerBtn" class="btn btn-danger" value="Register">
+                </div>
+                <p class="text-center mt-3">Already registered?
+                    <a tabindex="6" class="loginA" href="#">Log In</a>
+                </p>
+            </form>
+        </div>
+    </main>
+
+    <script src="../javascript/main.js"></script>
+    <script src="../javascript/alerts.js"></script>
+    <script type="module" src="/javascript/auth.js"></script>
+</body>
+</html>

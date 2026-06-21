@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="/css/fonts.css">
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/auth.css">
+  <link rel="icon" href="/images/logo.svg" type="image/svg+xml">
+  <title>Pump Rivals | Add Exercise</title>
+</head>
+
+<body class="d-md-flex">
+
+  <!-- #region Nav -->
+   
+  <header id="nav-container">
+
+  </header>
+
+  <!-- #endregion -->
+
+  <main class="container">
+    <div class="form-container">        
+        <form class="card p-4 shadow-sm" id="addExerciseForm">
+            <div class="text-center mb-4">
+                <h1>Pump Rivals</h1>
+            </div>            
+            <h2 class="h4 mb-3 text-center">Add A New Workout</h2>
+            <div class="mb-3">
+                <label for="exName" class="form-label">Exercise name:</label>
+                <input tabindex="1" id="exName" type="text" class="form-control" name="exName" placeholder="Exercise Name" aria-label="Exercise Name">                
+            </div>
+            <div class="mb-3">
+                <label for="exMuscle" class="form-label">Muscle(s) Trained:</label>
+                <input type="text" tabindex="2"  class="form-control" id="exMuscle" name="exMuscle" aria-label="Muscle(s) Trained">     
+            </div>
+            <div class="mb-3">
+                <label for="exDes" class="form-label">Exercise Description:</label>
+                <input tabindex="3" id="exDes" name="exDes" type="text" class="form-control" placeholder="Exercise Description" aria-label="Exercise Description">                
+            </div>
+            <div class="mb-3">
+                <label for="exEquip" class="form-label">Exercise Equipment:</label>
+                <input tabindex="4" id="exEquip" name="exEquip" type="text" class="form-control" placeholder="Exercise Equipment" aria-label="Exercise Equipment">     
+            </div>
+            <div class="mb-3">
+                <label for="exCategory" class="form-label">Workout Category:</label>
+                <select tabindex="5"  class="form-control" id="exCategory" name="exCategory" aria-label="Workout Category">
+                    
+                </select>        
+            </div>
+            <div class="mb-3">
+                <label for="exPoints" class="form-label">Exercise Points:</label>
+                <input tabindex="7" id="exPoints" name="exPoints" type="number" step="1" max="3" min="1" class="form-control" placeholder="Exercise Points" aria-label="Exercise Points">                
+            </div>
+            <div class="d-grid">
+                <input tabindex="6" id="addExerciseBtn" type="button" class="btn btn-danger" value="Add Exercise">
+            </div>
+        </form>           
+    </div>
+  </main>
+
+  <script src="/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="/javascript/alerts.js"></script>
+  <script src="/javascript/main.js"></script>
+  <script src="/javascript/loadTemplate.js"></script>
+  <script src="/javascript/addexercise.js"></script>
+</body>
+</html>

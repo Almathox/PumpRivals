@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="/css/fonts.css">
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/auth.css">
+    <link rel="icon" href="/images/logo.svg" type="image/svg+xml">
+    <title>PumpRivals | Reset Password</title>
+</head>
+<body>
+    <main class="container d-flex align-items-center justify-content-center h-100">
+        <!-- Reset Form -->
+        <div class="form-container" id="login">
+            <form class="card p-4 shadow-sm">
+                <div class="text-center mb-4">
+                    <h1>Pump Rivals</h1>
+                </div>
+                <h2 class="h4 mb-3 text-center">RESET PASSWORD</h2>
+
+                <div class="mb-3">
+                    <label for="newPw" class="form-label">New Password:</label>
+                    <div class="input-group">
+                        <input tabindex="1" id="newPw" type="password" name="newPw" class="form-control" placeholder="New Password"
+                            aria-label="New Password">
+                        <button type="button" class="btn btn-outline-secondary eye-icon">
+                            <i class="fa-solid fa-eye-slash"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="newPw" class="form-label">New Password:</label>
+                    <div class="input-group">
+                        <input tabindex="2" id="newPwAgain" type="password" name="newPwAgain" class="form-control" placeholder="New Password Again"
+                            aria-label="New Password Again">
+                        <button type="button" class="btn btn-outline-secondary eye-icon">
+                            <i class="fa-solid fa-eye-slash"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="d-grid">
+                    <input tabindex="3" id="confirmPwResetBtn" type="button" class="btn btn-danger" value="Reset password">
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <script src="/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="/javascript/alerts.js"></script>
+    <script src="/javascript/main.js"></script>
+    <script type="module" src="/javascript/resetpassword.js"></script>
+</body>
+</html>

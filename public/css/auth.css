@@ -1,0 +1,22 @@
+body
+{
+    height: 100vh;
+    background: 
+    radial-gradient(transparent, black),
+    url('/images/authBg.webp');
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.card 
+{
+    width: var(--width-card);
+    max-width: 100%;
+    margin: auto;
+}
+  
+a
+{
+    color: var(--color-brand);
+}

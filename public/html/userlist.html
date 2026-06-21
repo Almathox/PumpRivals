@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="/css/fonts.css">
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/training.css">
+    <link rel="icon" href="/images/logo.svg" type="image/svg+xml">
+    <title>Pump Rivals | User Lists</title>
+</head>
+
+<body class="d-md-flex">
+    <header id="nav-container">
+
+    </header>
+    <!-- #endregion -->
+    <main class="container">
+        <div id="exerciseCards">
+            <div class="card p-4">
+                <h1>All Users</h1>
+                <div class="workout-form">
+                    <div class="list-group gap-2" id="userCardsContainer">
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+      <!--DELETE FRIEND MODAL -->
+      <div class="modal fade" id="deleteUserModal" tabindex="-1" aria-labelledby="deleteUserModalLabel"
+      aria-hidden="true">
+      <div class="modal-dialog">
+          <div class="modal-content card">
+              <div class="modal-header">
+                  <h4 class="modal-title" id="deleteUserModalLabel">Delete User</h4>
+                  <button type="button" class="modal-close" data-bs-dismiss="modal" aria-label="Close">
+                      <i class="fa-solid fa-xmark"></i>
+              </div>
+              <div class="modal-body">
+                  <h5>Are you sure you want to delete this user?</h5>
+              </div>
+              <div class="modal-footer">
+                  <button type="button" class="btn btn-danger" id="confirmDeleteBtn">Yes</button>
+                  <button type="button" class="btn btn-outline-danger" id="cancelDeleteBtn"
+                      data-bs-dismiss="modal">No</button>
+              </div>
+          </div>
+      </div>
+  </div>
+
+    <script src="/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="/javascript/alerts.js"></script>
+    <script src="/javascript/main.js"></script>
+    <script src="/javascript/loadTemplate.js"></script>
+    <script src="/javascript/userlist.js"></script>
+</body>
+</html>

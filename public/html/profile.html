@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="/css/fonts.css">
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/profile.css">
+    <link rel="icon" href="/images/logo.svg" type="image/svg+xml">
+    <title>Pump Rivals | Profile</title>
+</head>
+
+<body class="d-md-flex">
+    
+    <!-- #region Nav -->
+
+    <header id="nav-container">
+
+    </header>
+
+    <!-- #endregion -->
+    <main class="container align-items-center">
+        <div class="edit-menu position-relative">
+            <div class="profile-header d-flex flex-row justify-content-between align-items-center">
+                <!-- Profile Picture Section -->
+                <div class="profile-picture-container text-center">
+                    <img id="profilePicture" src="/images/profilePics/profPicTest.jpg" alt="Profile Picture"
+                        class="profile-picture">
+                    <input type="file" id="fileInput" class="d-none" accept="image/*">
+                    <span class="profile-btn edit-btn" id="fileInputBtn" data-bs-toggle="tooltip"
+                        data-bs-placement="top" title="Edit Profile Picture">
+                        <i class="fas fa-pen"></i>
+                    </span>
+                </div>
+                <!-- Settings button -->
+                <button class="btn settings-btn rounded-circle fs-4" data-bs-toggle="modal"
+                    data-bs-target="#settingsModal">
+                    <i class="fa-solid fa-gear"></i>
+                </button>
+            </div>
+            <div class="profile-main">
+                <!-- Display Name Section -->
+                <div class="edit-field">
+                    <input type="text" id="displayName" disabled>
+                    <span class="profile-btn edit-btn" data-bs-toggle="tooltip" data-bs-placement="top"
+                        title="Edit Display Name">
+                        <i class="fas fa-pen" id="displayEditBtn"></i>
+                        <i class="fas fa-save d-none" id="displaySaveBtn"></i>
+                    </span>
+                </div>
+                <!-- Email Section -->
+                <div class="edit-field">
+                    <input type="email" id="email" disabled>
+                    <span class="profile-btn edit-btn" data-bs-toggle="tooltip" data-bs-placement="top"
+                        title="Edit Email Address">
+                        <i class="fas fa-pen" id="emailEditBtn" data-bs-toggle="modal"
+                            data-bs-target="#changeEmailModal"></i>
+                        <i class="fas fa-save d-none" id="emailSaveBtn"></i>
+                    </span>
+                </div>
+                <!-- Mobile Section -->
+                <div class="edit-field">
+                    <input type="text" id="mobile" placeholder="Add mobile number" disabled>
+                    <span class="profile-btn edit-btn" data-bs-toggle="tooltip" data-bs-placement="top"
+                        title="Edit Mobile Number">
+                        <i class="fas fa-pen" id="mobileEditBtn"></i>
+                        <i class="fas fa-save d-none" id="mobileSaveBtn"></i>
+                    </span>
+                </div>
+                <!-- Password Section -->
+                <div>
+                    <button class="btn btn-outline-danger" id="passwordBtn" data-bs-toggle="modal"
+                        data-bs-target="#changePasswordModal">
+                        Change Password
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Settings modal -->
+    <div class="modal fade" id="settingsModal" tabindex="-1" aria-labelledby="settingsModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content card">
+                <div class="modal-header">
+                    <h4 class="modal-title" id="settingsModalLabel">Settings</h4>
+                    <button type="button" class="modal-close" data-bs-dismiss="modal" aria-label="Close">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <!-- Buttons inside modal -->
+                    <div class="d-grid gap-2">
+                        <!-- Logout Button -->
+                        <button class="btn btn-outline-danger" id="signoutBtnModal">Sign Out</button>
+                        <hr>
+                        <!-- Add Exercise / Exercise List Button -->
+                        <button class="btn btn-danger" id="addExerciseBtn">Add Exercise</button>
+                        <button class="btn btn-danger" id="exerciseListBtn">Exercise List</button>
+                        <button class="btn btn-danger" id="userListBtn">User List</button>
+                        <hr>
+                        <!-- Delete Account Button -->
+                        <button class="btn text-danger" id="deleteAccountBtn">Delete Account</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Email change modal -->
+    <div class="modal fade" id="changeEmailModal" tabindex="-1" aria-labelledby="changeEmailLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content card">
+                <div class="modal-header">
+                    <h4 class="modal-title" id="changeEmailLabel">Change Email</h4>
+                    <button type="button" class="modal-close" data-bs-dismiss="modal" aria-label="Close">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="d-grid gap-2">
+                        <label for="newEmail">New Email:</label>
+                        <input type="email" id="newEmail" placeholder="New Email">
+                        <button id="sendChangeMailBtn" class="btn btn-danger">Send</button>
+                    </div>
+                    <div class="d-grid gap-2 mt-5 d-none" id="confirmChangeEmailDiv">
+                        <label for="verCode">Verification Code:</label>
+                        <input type="verCode" id="verCode" placeholder="Type in the received verification code">
+                        <button id="confirmEmailChangeBtn" class="btn btn-danger">Confirm Change</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Change password Modal -->
+    <div class="modal fade" id="changePasswordModal" tabindex="-1" aria-labelledby="changePasswordLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content card">
+                <div class="modal-header">
+                    <h4 class="modal-title" id="changePasswordLabel">Change Password</h4>
+                    <button type="button" class="modal-close" data-bs-dismiss="modal" aria-label="Close">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="d-grid gap-2">
+                        <div class="mb-3">
+                            <label for="oldPassword" class="form-label">Old Password:</label>
+                            <div class="input-group">
+                                <input tabindex="3" id="oldPassword" type="password" class="form-control"
+                                    placeholder="Old Password" aria-label="Old Password">
+                                <button type="button" class="btn btn-outline-secondary eye-icon">
+                                    <i class="fa-solid fa-eye-slash"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="newPassword1" class="form-label">New Password:</label>
+                            <div class="input-group">
+                                <input tabindex="3" id="newPassword1" type="password" class="form-control"
+                                    placeholder="New Password" aria-label="New Password">
+                                <button type="button" class="btn btn-outline-secondary eye-icon">
+                                    <i class="fa-solid fa-eye-slash"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="newPassword2" class="form-label">New Password Again:</label>
+                            <div class="input-group">
+                                <input tabindex="3" id="newPassword2" type="password" class="form-control"
+                                    placeholder="New Password Again" aria-label="New Password Again">
+                                <button type="button" class="btn btn-outline-secondary eye-icon">
+                                    <i class="fa-solid fa-eye-slash"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <button id="saveBtn" class="btn btn-danger">Change Password</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="deleteProfileModal" tabindex="-1" aria-labelledby="deleteProfileModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content card">
+            <div class="modal-header">
+                <h4 class="modal-title" id="deleteProfileModalLabel">Delete Acocunt</h4>
+                <button type="button" class="modal-close" data-bs-dismiss="modal" aria-label="Close">
+                <i class="fa-solid fa-xmark"></i>
+            </div>
+            <div class="modal-body">
+                <h5>Are you sure you want to delete your profile?</h5>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-danger" id="confirmDeleteBtn">Yes</button>
+                <button type="button" class="btn btn-outline-danger" id="cancelDeleteBtn" data-bs-dismiss="modal">No</button>
+            </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="/javascript/alerts.js"></script>
+    <script src="/javascript/main.js"></script>
+    <script src="/javascript/loadTemplate.js"></script>
+    <script type="module" src="/javascript/profile.js"></script>
+</body>
+</html>

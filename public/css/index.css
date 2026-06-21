@@ -1,0 +1,290 @@
+/* #region Idézetek */
+.quote 
+{
+  background: var(--color-gradient);
+  border-radius: var(--border-radius) 0 var(--border-radius) 0;
+  text-transform: uppercase;
+  min-height: var(--font-size-quote);
+  padding-inline: var(--padding-small);
+  border: var(--border-small) solid var(--color-2);
+   
+}
+
+.quote
+{
+    width: 100%;
+    color: white;
+}
+
+#quotePlace
+{
+  color: white;
+}
+
+.quote i 
+{
+  position: absolute;
+  font-size: var(--font-size-quote);
+  top: 0;
+  z-index: 0;
+  opacity: .5;
+}
+
+.quote i:nth-child(1) 
+{
+  left: var(--padding-small);
+  color: var(--color2);
+}
+
+.quote i:nth-child(2) 
+{
+  right: var(--padding-small);
+  color: var(--brand-color);
+}
+
+/* #endregion */
+
+/* #region CALENDAR */
+  .table-div
+  {
+    overflow-x: scroll;
+  }
+
+  .calendar-table 
+  {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: var(--padding-xsmall);
+    background-color: var(--color-primary);
+    border-radius: calc(var(--border-radius) / 2);
+    overflow: hidden;
+  }
+  
+  .calendar-table thead .weekdays th 
+  {
+    font-weight: bold;
+    color: var(--color1);
+    background-color: var(--color-primary);
+    padding: var(--padding-xsmall);
+    border-radius: calc(var(--border-radius) / 2);
+    text-align: center;
+  }
+  
+  .calendar-table tbody td 
+  {
+    background: var(--color-secondary);
+    font-size: var(--font-size-xsmall);
+    text-align: center;
+    padding:  var(--padding-xsmall);
+    border-radius: var(--border-radius);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    vertical-align: middle;
+  }
+  
+  .calendar-table tbody td:hover:not(.empty) 
+  {
+    background: var(--color-border);
+  }
+  
+  .calendar-table tbody td.today 
+  {
+    background: var(--color-brand)!important;
+    color: white;
+    font-weight: bold;
+  }
+  
+  .calendar-table tbody td.today:hover 
+  {
+    background-color: var(--color-brand-alt)!important;
+  }
+  
+  .calendar-table tbody td.empty 
+  {
+    background: transparent;
+    pointer-events: none;
+  }
+  
+  .calendar .button 
+  {
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    font-size: var(--font-size-bubble-icon);
+    color: var(--color-brand);
+    transition: all 0.2s ease-in-out;
+  }
+  
+  .calendar .button:hover 
+  {
+    color: var(--color3);
+    transform: scale(var(--scale-small));
+  }
+
+
+.streakDay
+{
+  border: var(--border-small) solid gold!important;
+}
+
+.card-section .box
+{
+  --color-mask: var(--color-primary);
+
+  position: relative;
+  overflow: hidden;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.card-section .box > *
+{
+  z-index: 1;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+.card-section .box::after
+{
+  --size-mask: 150px;
+
+
+  z-index: 0;
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 100%;
+  
+  background: var(--color-mask);
+  mask-image: var(--url-mask);
+  mask-size: var(--size-mask);
+  mask-repeat: no-repeat;
+  
+
+  bottom: 0px;
+  right: 0;
+}
+
+
+.streak-box
+{
+  --url-mask: url('/fontawesome/svgs/solid/fire.svg'); 
+}
+
+.rank-box
+{
+  --url-mask: url('/fontawesome/svgs/solid/trophy.svg'); 
+}
+
+#rankPlace
+{
+  text-transform: uppercase;
+}
+
+ /* #endregion */
+
+ #addFriendsModal .modal-body
+ {
+    gap: var(--padding-xsmall);
+   
+ }
+
+
+ .friend-search
+ {
+  border-top-left-radius: 0;
+ }
+
+
+ .userDiv
+ {
+  background-color: var(--color-primary);
+  border-radius: 2rem;
+ }
+
+ .nameDiv p
+ {
+  color: var(--color-1);
+ }
+
+ .userDiv .btn
+ {
+  border-radius: 1rem 2rem 2rem 1rem;
+  padding: var(--padding-xsmall);
+ }
+
+ #friendList
+{
+  max-height: 200px;
+  overflow-y: scroll;
+  scrollbar-width: thin;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  gap: var(--padding-xsmall);
+  background-color: var(--color-primary);
+  padding: var(--padding-xsmall);
+  border-radius: var(--border-radius);
+}
+
+
+#friendList .info-icon
+{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100%;
+}
+#friendList .info-icon i
+{
+  color: var(--color-font);
+  background-color: var(--color-primary);
+  border-radius: 100%;
+}
+
+#friendList li
+{
+  background-color: var(--color-secondary);
+  border-radius: var(--border-radius);
+  display: flex;
+  flex-direction: row;
+  padding: var(--padding-xsmall); 
+  gap: var(--padding-xsmall);
+ justify-content: center;
+ align-items: center;
+ max-width: 100%;
+ justify-content: space-between; 
+ align-items: center;
+}
+
+#friendList li .btn
+{
+  border-radius: var(--border-radius) 2rem 2rem var(--border-radius);
+}
+
+.popover {
+  background-color: var(--color-secondary);
+  color: var(--color-font) !important;
+  border: var(--border-small) solid var(--color-border);
+}
+
+.popover-arrow::after 
+{
+  border-top-color: var(--color-border) !important;
+}
+
+.popover-header {
+  background-color: var(--color-secondary);
+  color: var(--color-font);
+  border-bottom: none;
+  text-align: center;
+}
+
+.popover-body
+{
+  width: max-content;
+  margin-top: 0 !important;
+  margin: var(--padding-xsmall);
+  background-color: var(--color-primary);
+  color: var(--color-font);
+  border-radius: var(--border-radius);
+}

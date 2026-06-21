@@ -1,0 +1,96 @@
+.profile-picture-container 
+{
+    --prof-pic-size: 200px;
+    position: relative;
+    max-width: var(--prof-pic-size);
+    aspect-ratio: 1;
+}
+
+.profile-picture 
+{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: var(--border-small) solid var(--color-brand);
+    padding: var(--padding-xsmall);
+}
+
+.profile-picture-container>.edit-btn 
+{
+    position: absolute;
+    bottom: var(--padding-xsmall);
+    right: var(--padding-xsmall);
+    background-color: var(--color-primary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: var(--padding-xsmall);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.edit-menu 
+{
+    width: 500px;
+    max-width: 100%;
+    background: var(--color-secondary);
+    border-radius: calc(var(--border-radius) * 4) var(--border-radius) var(--border-radius) var(--border-radius);
+    padding: 0;
+    border: var(--border-small) solid var(--color-border);
+    padding: var(--padding-xsmall);
+}
+
+.edit-field 
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    padding: var(--padding-xsmall);
+    border-radius: var(--border-radius);
+    background-color: var(--color-primary);
+    position: relative;
+}
+
+.edit-field input 
+{
+    border: none;
+    background: transparent;
+    padding-inline: var(--padding-xsmall);
+
+}
+
+.profile-btn 
+{
+    color: var(--color-brand);
+    cursor: pointer;
+    position: absolute;
+    right: 0;
+    padding: var(--padding-small);
+}
+
+.settings-btn 
+{
+    align-self: flex-start;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 1;
+}
+
+.profile-header 
+{
+    margin-bottom: var(--padding-small);
+}
+
+.delete-btn
+{
+    border: 0;
+    background-color: transparent;
+    color: var(--color1);
+    display: inline !important;
+    margin: auto;
+    width: max-content;
+}
+

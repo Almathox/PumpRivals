@@ -1,0 +1,172 @@
+.gold 
+{
+    --color-mask: 
+    linear-gradient(
+        -72deg,
+        #ffde45,
+        #ffffff 16%,
+        #ffde45 21%,
+        #ffffff 24%,
+        #452100 27%,
+        #ffde45 36%,
+        #ffffff 45%,
+        #ffffff 60%,
+        #ffde45 72%,
+        #ffffff 80%,
+        #ffde45 84%,
+        #452100
+      ) !important;
+}
+
+.silver 
+{
+    --color-mask: 
+    linear-gradient(
+    -72deg,
+    #dedede,
+    #ffffff 16%,
+    #dedede 21%,
+    #ffffff 24%,
+    #454545 27%,
+    #dedede 36%,
+    #ffffff 45%,
+    #ffffff 60%,
+    #dedede 72%,
+    #ffffff 80%,
+    #dedede 84%,
+    #a1a1a1
+  ) !important;
+
+
+}
+
+.bronze 
+{
+    --color-mask:
+    linear-gradient(
+    -72deg,
+    #ca7345,
+    #ffdeca 16%,
+    #ca7345 21%,
+    #ffdeca 24%,
+    #a14521 27%,
+    #ca7345 36%,
+    #ffdeca 45%,
+    #ffdeca 60%,
+    #ca7345 72%,
+    #ffdeca 80%,
+    #ca7345 84%,
+    #732100
+  ) !important;
+
+}
+
+table 
+{
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    color: var(--color-font);
+}
+
+thead 
+{
+    text-transform: uppercase;
+    background-color: transparent;
+}
+
+tbody 
+{
+    background-color: var(--color-primary);
+}
+.placementTh 
+{
+    --color-mask: linear-gradient(
+        -72deg,
+        #4a4a4a,
+        #b0b0b0 16%,
+        #4a4a4a 21%,
+        #b0b0b0 24%,
+        #2f2f2f 27%,
+        #4a4a4a 36%,
+        #b0b0b0 45%,
+        #b0b0b0 60%,
+        #4a4a4a 72%,
+        #b0b0b0 80%,
+        #4a4a4a 84%,
+        #1a1a1a
+      )
+      ;    
+    position: relative;
+    overflow: hidden;
+}
+
+.placementTh > * 
+{
+    position: relative;
+    z-index: 1;
+    color: var(--color-font);
+    text-shadow: 0px 0px 10px black;
+}
+
+.placementTh::after 
+{
+    --size-mask: 70px;
+    --url-mask: url('/fontawesome/svgs/solid/trophy.svg');
+    z-index: 0;
+    position: absolute;
+    content: "";
+    width: var(--size-mask);
+    height: var(--size-mask);    
+    background: var(--color-mask);
+    mask-image: var(--url-mask);
+    mask-size: var(--size-mask);
+    mask-repeat: no-repeat;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+}
+
+th,
+td 
+{
+    padding: 12px;
+    text-align: center;
+    border: 1px solid var(--color-secondary);
+    hyphens: auto;
+}
+
+td>h3 
+{
+    font-size: var(--font-size-large)
+}
+
+td>span 
+{
+    color: var(--color-1);
+}
+
+th 
+{
+    text-transform: uppercase;
+
+}
+
+.btn-filter 
+{
+    aspect-ratio: 1;
+    border-radius: 100%;
+}
+
+.btn-filter img 
+{
+    filter: invert(100%);
+    width: 20px;
+    height: 20px;
+}
+
+#currentUser
+{
+    box-shadow: inset 0 0 15px 2px var(--color-brand);
+}

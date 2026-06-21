@@ -1,0 +1,407 @@
+:root 
+{
+  --carousel-width: 600px;
+  --fade-duration: 500ms;
+  --size-publicCheck: 60px;
+  --color-border-publicCheck: #00d2ff;
+  --color-gradient-publicCheck: linear-gradient(90deg, #00d2ff 0%, #3a47d5 100%);
+}
+
+main 
+{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.carousel-container 
+{
+  gap: var(--padding-small);
+}
+
+.carousel 
+{
+  max-width: var(--carousel-width);
+  height: 250px;
+  padding: 0;
+}
+
+.carousel-item
+{
+  padding: var(--padding-xsmall);
+}
+
+.carousel-inner 
+{
+  position: relative;
+  border-radius: var(--border-radius);
+  outline: var(--border-small) solid var(--color-accent);
+  padding: var(--padding-small);
+  background: var(--color-secondary);
+}
+
+.check-container input 
+{
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.check-container 
+{
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 2;
+  display: inline-block;
+  cursor: pointer;
+  user-select: none;
+}
+
+.checkmark {
+  font-size: var(--font-size-xsmall);
+  font-family: "Oswald";
+  text-transform: uppercase;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--size-publicCheck);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: var(--border-small) solid var(--color-border-publicCheck);
+  background: transparent;
+  color: var(--color-border-publicCheck);
+  text-align: center;
+  word-break: break-word;
+  transition: all 0.3s ease;
+}
+
+.check-container input:checked + .checkmark {
+  background: var(--color-gradient-publicCheck);
+  color: var(--color-primary);
+  border-color: var(--color-border-publicCheck);
+}
+
+.carousel-item li::marker 
+{
+  color: var(--color-brand);
+}
+
+.carousel-item>img 
+{
+  height: 60%;
+  object-fit: contain;
+}
+
+.carousel-item.active>img 
+{
+  filter: drop-shadow(2px -5px 20px var(--color-accent));
+}
+
+.carousel-caption 
+{
+  width: max-content;
+  justify-self: center;
+  color: var(--color-font);
+}
+
+.carousel p
+{
+  color: var(--color-1);
+}
+
+.carousel-caption ul
+{
+  text-align: left;
+}
+
+.carousel-indicators button
+{
+  background-color: var(--color-font) !important;
+}
+
+.carousel-control
+{
+  color: var(--color-font) !important;
+}
+
+#showWorkoutDiv, #customContent, #exerciseCards
+{
+  height: 90vh;
+}
+
+#showWorkoutDiv .card, #customContent .card, #exerciseCards .card
+{
+  height: 100%;
+}
+
+.workout-form
+{
+  height: 100%;
+  background-color: var(--color-primary);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+}
+
+.list-group
+{
+  height: 100%;  
+  border-radius: 0;
+  overflow-y: scroll;
+  overflow-x: hidden;
+}
+
+.list-group-item
+{
+  border-bottom: var(--border-small) solid var(--color-1);
+    height: var(--size-exercise);
+    border: 0;
+    border-bottom: var(--border-small) solid var(--color-secondary);
+    background-color: transparent;
+    
+    transition: transform var(--fade-duration) ease-out;
+}
+
+.workout.list-group-item.fade-out 
+{
+  transform: translateX(100%);
+  display: none;
+}
+
+.descDiv
+{
+  flex-basis: 50%;
+  text-align: start;
+}
+
+
+.list-group-item h5
+{
+  text-transform: uppercase;
+  color: var(--color-brand);
+}
+
+#showWorkoutDiv .btn, #customContent .btn
+{
+  text-transform: uppercase;
+}
+
+#showWorkoutDiv h1, #customContent h1
+{
+  font-family: 'Windpower';
+  text-align: center;
+}
+
+#showWorkoutDiv h3, #customContent h3
+{
+  text-align: center;
+}
+
+.theme-container
+{
+  margin-block: var(--padding-small);
+}
+
+.theme-player
+{
+  background: var(--color-brand);
+  border: var(--border-medium) solid var(--color-brand-alt);
+  padding: var(--padding-small);
+  border-radius: var(--border-radius);
+  
+}
+
+.theme-player div
+{
+  display: flex;
+  gap: var(--padding-small);
+  justify-content: start;
+  align-items: center;
+  height: 100%;
+}
+
+.theme-player #playPauseBtn,
+.theme-player #muteBtn
+{
+  background-color: var(--color-primary);
+  border: var(--border-medium) solid var(--color-border);
+  border-radius: 2rem;
+  width: 60px;
+  aspect-ratio: 1;
+  z-index: 1;
+}
+
+.theme-player #currentTime
+{
+  border-radius: var(--border-radius);
+  border: var(--border-medium) solid var(--color-border);
+  background-color: var(--color-primary);
+  padding: var(--padding-xsmall);
+  
+}
+
+.theme-player #progressBar 
+{
+  -webkit-appearance: none; /* Required for Chrome */
+  appearance: none;
+  background: transparent;
+  background-color: var(--color-primary);
+  padding: var(--padding-small);
+  border-radius: var(--border-radius);
+  border: var(--border-medium) solid var(--color-border);
+}
+
+/* === Track (background line) === */
+.theme-player #progressBar::-webkit-slider-runnable-track,
+.theme-player #progressBar::-moz-range-track 
+{
+  background: var(--color-secondary);
+  height: 10px;
+}
+
+/* === Progress (filled portion before thumb — Firefox only) === */
+.theme-player #progressBar::-moz-range-progress 
+{
+  background: var(--color-gradient);
+  border-radius: var(--border-radius);
+  height: 10px;
+}
+
+/* === Thumb (the draggable dot) === */
+.theme-player #progressBar::-webkit-slider-thumb,
+.theme-player #progressBar::-moz-range-thumb 
+{
+  background: var(--color-font) !important;
+  border-radius: 50%;
+  width: var(--font-size-large);
+  height: var(--font-size-large);
+}
+
+.task-checkbox[type="checkbox"] 
+{
+  --input-size: 60px;
+  width: var(--input-size);
+  height: var(--input-size);
+  border: 2px solid var(--color-brand);
+  border-radius: 50%; 
+  accent-color: var(--color-brand);
+  background-color: transparent;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.task-checkbox[type="checkbox"]:checked
+{
+  background-color: var(--color-brand);
+}
+
+.setsContainer, .repsContainer
+{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  
+}
+
+.setsContainer .setsAmount, .repsContainer .repsAmount
+{
+  text-align: center;
+}
+
+.selectedExercise
+{
+  box-shadow: inset 0 0 0 2px var(--color-brand);
+}
+
+.feladat
+{
+  gap: var(--padding-small);
+}
+
+.feladat .inputDiv
+{
+  display: flex;
+  flex-direction: row;
+  gap: var(--padding-small);
+}
+
+.increaseBtn
+{
+  border-radius: var(--border-radius) var(--border-radius) 0 0;
+}
+
+.decreaseBtn
+{
+  border-radius: 0 0 var(--border-radius) var(--border-radius);
+}
+
+#addWorkoutDiv
+{
+  gap: var(--padding-small);
+}
+
+.workout
+{
+  position: relative;
+  display: inline-block;
+  padding: 10px;
+  font-size: 20px;
+}
+
+.workout::after 
+{
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 0%;
+  height: var(--border-small);
+  background: var(--color-brand);
+  transition: width var(--fade-duration) ease-in-out;
+}
+
+.completed::after 
+{
+  width: 100%;
+}
+
+.completed *
+{
+  color: grey !important;
+}
+
+.friend-made 
+{
+  --url-mask: url('/fontawesome/svgs/solid/user-group.svg');
+  --color-mask: var(--color-primary);
+  
+}
+
+.friend-made > *
+{
+  z-index: 1;
+  position: relative;
+}
+
+.friend-made::after
+{
+  z-index: 0;
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 100%;  
+  background: var(--color-mask);
+  mask-image: var(--url-mask);
+  mask-repeat: no-repeat;
+  bottom: 0;
+  left: 0;
+}
+
+.friend-made .friend-workout
+{
+  color: var(--color-border-publicCheck);
+  text-transform: uppercase;
+}
